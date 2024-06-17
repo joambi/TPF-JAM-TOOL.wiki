@@ -34,4 +34,10 @@ You don't need to register or personal details.
 7. Ensure the 'TPF-JAM-TOOL' is activated as your 'Aggregate'!
 8. Open Reaper -> /Applications/TPF-JAM-REAPER/REAPER.app
 
+Thats all!
+
+---
+
+
+
 
