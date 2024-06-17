@@ -14,5 +14,6 @@ NOTE: The LV2 version of these Plugins is experimental and not jet-ready!!
 * [ReaPack](https://reapack.com/) (ReaPack is a package manager)
 * [BlackHole](https://existential.audio/blackhole/) is a modern macOS virtual audio loopback driver that allows applications to pass audio to other applications with zero additional latency. Donate 0.
 
-NOTE:
-After downloading, open the dmg file and drag the [Reaper.app ](https://www.reaper.fm/download.php)into the folder '/Applications/TPF-JAM-REAPER'. Open the Reaper.app with Ctrl-click or right-click.
+   NOTE:
+   After downloading, open the dmg file and drag the [Reaper.app ](https://www.reaper.fm/download.php)into the folder '/Applications/TPF-  
+AM-REAPER'. Open the Reaper.app with Ctrl-click or right-click.
