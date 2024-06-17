@@ -18,6 +18,7 @@ NOTE: The LV2 version of the ICST AmbiPlugins is experimental and not jet-ready!
 **Note:**
 REAPER: [Reaper](https://www.reaper.fm/) 
 Download REAPER below for a free, fully functional 60-day evaluation. 
+
 You don't need to register or personal details.
 [Distribution](https://www.reaper.fm/dist-agreement.php)
 
@@ -27,3 +28,5 @@ You don't need to register or personal details.
 3. The installer needs to restart your computer!
 4. open terminal.app
 5. In Terminal, type: '``sudo xattr -rd com.apple.quarantine /Applications/TPF-JAM-REAPER``'
+6. open 'Reaper.app' from the Folder: /Applications/TPF-JAM-REAPER
+
