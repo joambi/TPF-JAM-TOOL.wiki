@@ -6,10 +6,10 @@ Make sure to have all these Applications pre-installed:
 * [TPF-Client_v2.0.13+](https://github.com/zhdk/tpf-client)
 * [ICST Ambisonics Plugins](https://github.com/schweizerweb/icst-ambisonics-plugins/wiki)
 ### Note:
-    REAPER: [Reaper]([Reaper.fm](https://www.reaper.fm/))
-    Download REAPER below for a free, fully functional 60-day evaluation.
-    You don't need to register or personal details.
-    [Distribution]([Distribution](https://www.reaper.fm/dist-agreement.php))
+REAPER: [Reaper]([Reaper.fm](https://www.reaper.fm/))
+Download REAPER below for a free, fully functional 60-day evaluation.
+You don't need to register or personal details.
+[Distribution]([Distribution](https://www.reaper.fm/dist-agreement.php))
 
 NOTE: The LV2 version of these Plugins is experimental and not jet-ready!!
 
