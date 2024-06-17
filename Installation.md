@@ -16,4 +16,12 @@ NOTE: The LV2 version of these Plugins is experimental and not jet-ready!!
 
    NOTE:
    After downloading, open the dmg file and drag the [Reaper.app ](https://www.reaper.fm/download.php)into the folder '/Applications/TPF-  
-AM-REAPER'. Open the Reaper.app with Ctrl-click or right-click.
+AM-REAPER'. Open the Reaper. App with Ctrl-click or right-click.
+
+
+## Installation the 'TPF-JAM-REAPER-TOOL':
+1. download the newest 'Installer_tpf-jam-reaper_v1.6b.pkg' from here: [https://github.com/jschuett/tpf-jam-reaper-tool/releases](https://github.com/jschuett/tpf-jam-reaper-tool/releases)
+2. open with right-click the installer and install the 'Installer for TPF-JAM-REAPER (v1.5.6b+)'
+3. The installer needs to restart your computer!
+4. open terminal.app
+5. In Terminal type: '``sudo xattr -rd com.apple.quarantine /Applications/TPF-JAM-REAPER``'
