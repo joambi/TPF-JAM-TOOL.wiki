@@ -12,8 +12,8 @@ NOTE: The LV2 version of the ICST AmbiPlugins is experimental and not jet-ready!
 * [IEM-Plugin-Suite](https://plugins.iem.at/)
 * [Reaper.fm](https://www.reaper.fm/) (DAW)-> Donate
 * [SWS/S&M](https://www.sws-extension.org/) (A Reaper Plugin Extention) -> Donate
-* [ReaPack](https://reapack.com/) (ReaPack is a package manager)
-* [BlackHole](https://existential.audio/blackhole/) is a modern macOS virtual audio loopback driver that allows applications to pass audio to other applications with zero additional latency. Donate 0.
+* [ReaPack](https://reapack.com/) (ReaPack is a package manager)-> Donate
+* [BlackHole](https://existential.audio/blackhole/) is a modern macOS virtual audio loopback driver that allows applications to pass audio to other applications with zero additional latency. -> Donate
 
 **Note:**
 REAPER: [Reaper](https://www.reaper.fm/) 
