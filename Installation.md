@@ -28,5 +28,6 @@ You don't need to register or personal details.
 3. The installer needs to restart your computer!
 4. open terminal.app
 5. In Terminal, type: '``sudo xattr -rd com.apple.quarantine /Applications/TPF-JAM-REAPER``'
-6. open 'Reaper.app' from the Folder: /Applications/TPF-JAM-REAPER
+6. Create in the 'Audio-Midi-Setting.[Audio-Midi-Setting](support.apple.com › guide › audio-midi-setup)app' an '[Aggregate](https://support.apple.com/en-us/102171)' with the name '**TPF-JAM-TOOL**'
+7. 
 
