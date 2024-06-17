@@ -22,6 +22,8 @@ Download REAPER below for a free, fully functional 60-day evaluation.
 You don't need to register or personal details.
 [Distribution](https://www.reaper.fm/dist-agreement.php)
 
+----
+
 # Installation the 'TPF-JAM-REAPER-TOOL':
 1. download the newest 'Installer_tpf-jam-reaper_v1.6b.pkg' from here: [https://github.com/jschuett/tpf-jam-reaper-tool/releases](https://github.com/jschuett/tpf-jam-reaper-tool/releases)
 2. open with right-click the installer and install the 'Installer for TPF-JAM-REAPER (v1.5.6b+)'
