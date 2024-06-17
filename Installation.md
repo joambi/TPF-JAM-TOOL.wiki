@@ -8,7 +8,7 @@ Make sure to have all these Applications pre-installed:
 
 NOTE: The LV2 version of the ICST AmbiPlugins is experimental and not jet-ready!!
 
-##* 3rd-party tools:
+### 3rd-party tools:
 * [IEM-Plugin-Suite](https://plugins.iem.at/)
 * [Reaper.fm](https://www.reaper.fm/) (DAW)-> Donate
 * [SWS/S&M](https://www.sws-extension.org/) (A Reaper Plugin Extention) -> Donate
