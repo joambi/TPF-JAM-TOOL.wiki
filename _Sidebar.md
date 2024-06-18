@@ -11,6 +11,7 @@
 * Basic functions
 * Advanced functions
 * Troubleshooting
+* [Q&A](https://github.com/jschuett/tpf-jam-reaper-tool/wiki/Q&A)
 * Conclusion
 * [Links & Referencing](https://github.com/jschuett/tpf-jam-reaper-tool?tab=readme-ov-file#links-and-referencing)
 
