@@ -28,11 +28,9 @@ You don't need to register or personal details.
 1. download the newest 'Installer_tpf-jam-reaper_v1.6b.pkg' from here: [https://github.com/jschuett/tpf-jam-reaper-tool/releases](https://github.com/jschuett/tpf-jam-reaper-tool/releases)
 2. open with right-click the installer and install the 'Installer for TPF-JAM-REAPER (v1.5.6b+)'
 3. The installer needs to restart your computer!
-4. open Terminal. app
-5. In Terminal, type: '``sudo xattr -rd com.apple.quarantine /Applications/TPF-JAM-REAPER``'
-6. Create in the 'Audio-Midi-Setting.[Audio-Midi-Setting](support.apple.com › guide › audio-midi-setup)app' an '[Aggregate](https://support.apple.com/en-us/102171)' with the name '**TPF-JAM-TOOL**'
-7. Ensure the 'TPF-JAM-TOOL' is activated as your 'Aggregate'!
-8. Open Reaper -> /Applications/TPF-JAM-REAPER/REAPER.app
+4. Create in the 'Audio-Midi-Setting.[Audio-Midi-Setting](support.apple.com › guide › audio-midi-setup)app' an '[Aggregate](https://support.apple.com/en-us/102171)' with the name '**TPF-JAM-TOOL**'
+5. Ensure the 'TPF-JAM-TOOL' is activated as your 'Aggregate'!
+6. Open Reaper -> /Applications/TPF-JAM-REAPER/REAPER.app
 
 Thats all!
 
