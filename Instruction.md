@@ -36,10 +36,10 @@ And now .... let's jam...
 ---
 
 
-### You can download the TPF-JAM-TOOL here: -> [Download](https://github.com/jschuett/TPF-JAM-TOOL-tool/releases/tag/v1.5.6)
+### You can download the TPF-JAM-TOOL here: https://github.com/jschuett/tpf-jam-tool/releases
 #### NOTE:
 TPF-JAM-TOOL is for testing and is still under development!
-Please read the [installation](https://github.com/jschuett/TPF-JAM-TOOL-tool/wiki/Installation) instructions!
+Please read the [installation](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Installation) instructions!
 
 ---
 
