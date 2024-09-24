@@ -2,8 +2,8 @@
 
 ## Pre-Installation:
 Make sure to have all these Applications pre-installed:
-* [TPF-JAM-REAPER-TOOL](https://github.com/jschuett/tpf-jam-reaper-tool)
-* [TPF-Client_v2.0.13+](https://github.com/zhdk/tpf-client)
+* [TPF-JAM-TOOL](https://github.com/jschuett/tpf-jam-tool)
+* [TPF-Client_v2.0.18+](https://github.com/zhdk/tpf-client)
 * [ICST Ambisonics Plugins](https://github.com/schweizerweb/icst-ambisonics-plugins/wiki)
 
 NOTE: The LV2 version of the ICST AmbiPlugins is experimental and not jet-ready!!
@@ -24,13 +24,13 @@ You don't need to register or personal details.
 
 ----
 
-# Installation the 'TPF-JAM-REAPER-TOOL':
-1. download the newest 'Installer_tpf-jam-reaper_v1.6b.pkg' from here: [https://github.com/jschuett/tpf-jam-reaper-tool/releases](https://github.com/jschuett/tpf-jam-reaper-tool/releases)
-2. open with right-click the installer and install the 'Installer for TPF-JAM-REAPER (v1.5.6b+)'
+# Installation the 'TPF-JAM-TOOL':
+1. download the newest 'Installer_tpf-jam-tool_v2.0beta.pkg' from here: [https://github.com/jschuett/tpf-jam-tool/releases](https://github.com/jschuett/tpf-jam-tool/releases)
+2. open with right-click the installer and install the 'Installer for TPF-JAM-TOOL (v2.0+)'
 3. The installer needs to restart your computer!
 4. Create in the 'Audio-Midi-Setting.[Audio-Midi-Setting](support.apple.com › guide › audio-midi-setup)app' an '[Aggregate](https://support.apple.com/en-us/102171)' with the name '**TPF-JAM-TOOL**'
 5. Ensure the 'TPF-JAM-TOOL' is activated as your 'Aggregate'!
-6. Open Reaper -> /Applications/TPF-JAM-REAPER/REAPER.app
+6. Open Reaper -> /Applications/TPF-JAM-TOOL/REAPER.app
 
 Thats all!
 
