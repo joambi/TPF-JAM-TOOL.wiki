@@ -32,7 +32,8 @@ You don't need to register or personal details.
 5. Create in the 'Audio-Midi-Setting.[Audio-Midi-Setting](support.apple.com › guide › audio-midi-setup)app' an '[Aggregate](https://support.apple.com/en-us/102171)' with the name '**TPF-JAM-TOOL**'
 6. Ensure the 'TPF-JAM-TOOL' is activated as your 'Aggregate'!
 7. Download the newest [Reaper](https://www.reaper.fm/) and drag and drop the Reaper.app to the /Applications/TPF-JAM-TOOL
-7. Open Reaper -> /Applications/TPF-JAM-TOOL/REAPER.app
+   Warning: Not to the Applications Folder!
+8. Open Reaper -> /Applications/TPF-JAM-TOOL/REAPER.app
 
 Thats all!
 
