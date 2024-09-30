@@ -14,6 +14,7 @@ NOTE: The LV2 version of the ICST AmbiPlugins is experimental and not jet-ready!
 * [SWS/S&M](https://www.sws-extension.org/) (A Reaper Plugin Extention) -> Donate
 * [ReaPack](https://reapack.com/) (ReaPack is a package manager)-> Donate
 * [BlackHole](https://existential.audio/blackhole/) is a modern macOS virtual audio loopback driver that allows applications to pass audio to other applications with zero additional latency. -> Donate
+* [FacePoseHeadTracker.app](https://www.patreon.com/posts/free-webcam-head-66124976)
 
 **Note:**
 REAPER: [Reaper](https://www.reaper.fm/) 
