@@ -54,10 +54,10 @@ Thats all!
 6. Install [Google Chrome.app](https://support.google.com/chrome/answer/95346?hl=de&co=GENIE.Platform%3DDesktop)
 
 ### Please preinstall:
-[BlackHole](https://existential.audio/blackhole/)
-* BlackHole2ch
-* BlackHole16ch
-* BlackHole64ch
+* [BlackHole](https://existential.audio/blackhole/)
+  * BlackHole2ch
+  * BlackHole16ch
+  * BlackHole64ch
 * [ICST Ambisonics Plugins](https://github.com/schweizerweb/icst-ambisonics-plugins/releases/tag/3.0.0.3)
 * [IEM Plugin-Suite](https://plugins.iem.at/download/)
 
