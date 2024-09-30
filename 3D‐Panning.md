@@ -11,3 +11,5 @@ The TPF-JAM-TOOL communicate with the TPF-Client.app over OSC (OpenSoundControl)
 * Work-around visual artefacts in settings panel after loading settings with load from.
   Settings from load from are immediately applied (no need to load settings twice)
   Menu About shows tpf-client's README, not Pd's.
+
+* For more informations about the ICST AmbiEncoder go to [https://ambisonics.ch/page/icst-ambisonics-plugins](ambisonics.ch)
