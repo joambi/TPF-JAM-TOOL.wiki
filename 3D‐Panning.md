@@ -1,5 +1,6 @@
 3D-Panning for Headphone
 
+![Fig.04 3D-panning for Headphone](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/3D-Panner.png)
 The TPF-JAM-TOOL communicate with the TPF-Client.app over OSC (OpenSoundControl).
 
 * The TPF-Client sending the 'Peer-names' to the Reaper Tracks and reflected also in the ICST_AmbiEnc plugin.
