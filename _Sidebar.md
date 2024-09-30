@@ -8,6 +8,7 @@
 * [Install the TPF-JAM-TOOL-TOOL](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Installation#installation-the-TPF-JAM-TOOL)
 * [Quick Start](https://github.com/jschuett/TPF-JAM-TOOL?tab=readme-ov-file#quick-start)
 * [Basic functions](https://github.com/jschuett/tpf-jam-tool/wiki/Basic-functions)
+* [3D-Panning]()
 * [Troubleshooting](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Troubleshooting)
 * [Q&A](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Q&A)
 * [Links & Referencing](https://github.com/jschuett/TPF-JAM-TOOL?tab=readme-ov-file#links-and-referencing)
