@@ -7,6 +7,7 @@
 * [Pre-Installation](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Installation#pre-installation)
 * [Install the TPF-JAM-TOOL-TOOL](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Installation#installation-the-TPF-JAM-TOOL)
 * [Quick Start](https://github.com/jschuett/TPF-JAM-TOOL?tab=readme-ov-file#quick-start)
+* [How works the TPF-Client](https://github.com/zhdk/tpf-client)
 * [Basic functions](https://github.com/jschuett/tpf-jam-tool/wiki/Basic-functions)
 * [3D-Panning]()
 * [Troubleshooting](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Troubleshooting)
