@@ -48,31 +48,34 @@ Thats all!
 `TPF-JAM-TOOL has not been tested on [macOS Sequoia](https://www.apple.com/chde/macos/macos-sequoia/).`
 
 2. unzip the 'TPF-JAM-TOOL.zip' and move the Folder to your /Applications Folder.
+3. TPF-JAM-TOOL --> /Applications
+4. [TPF-Client.app](https://github.com/zhdk/tpf-client/blob/main/README.md) --> /Applications
+5. FacePoseHeadTraker.app --> /Applications
+6. Install [Google Chrome.app](https://support.google.com/chrome/answer/95346?hl=de&co=GENIE.Platform%3DDesktop)
 
-* TPF-JAM-TOOL --> /Applications
-[TPF-Client.app](https://github.com/zhdk/tpf-client/blob/main/README.md) --> /Applications
-FacePoseHeadTraker.app --> /Applications
-Install [Google Chrome.app](https://support.google.com/chrome/answer/95346?hl=de&co=GENIE.Platform%3DDesktop)
-Please preinstall:
+### Please preinstall:
 [BlackHole](https://existential.audio/blackhole/)
-BlackHole2ch
-BlackHole16ch
-BlackHole64ch
-[ICST Ambisonics Plugins](https://github.com/schweizerweb/icst-ambisonics-plugins/releases/tag/3.0.0.3)
-[IEM Plugin-Suite](https://plugins.iem.at/download/)
-INSTALLATION:
-Unzip ‘Installer_TPF-JAM-TOOL_v2.0beta.pkg.zip’
-Right-click on the installer and install ‘Installer for TPF-JAM-TOOL_v2.0beta’
-Reboot your computer!
-Download [Reaper] ()
-Drag the Reaper.app into the folder ‘REAPER-JAM-TOOL’ [ /Applications/TPF-JAM-TOOL]
+* BlackHole2ch
+* BlackHole16ch
+* BlackHole64ch
+* [ICST Ambisonics Plugins](https://github.com/schweizerweb/icst-ambisonics-plugins/releases/tag/3.0.0.3)
+* [IEM Plugin-Suite](https://plugins.iem.at/download/)
+
+### INSTALLATION:
+* Unzip ‘Installer_TPF-JAM-TOOL_v2.0beta.pkg.zip’
+* Right-click on the installer and install ‘Installer for TPF-JAM-TOOL_v2.0beta’
+  Reboot your computer!
+* Download [Reaper](https://www.reaper.fm/download.php)
+* Drag the Reaper.app into the folder ‘REAPER-JAM-TOOL’ [ /Applications/TPF-JAM-TOOL]
+
 Apple problem: The first time you have to open the applications with right-click or control-click (trackpad with two-finger click)
 The TPF client requires the Apple right in the system settings for the first time
 
-Note:
+### Note:
 REAPER: [Reaper](https://www.reaper.fm/)
 Download REAPER below for a free, fully functional 60-day trial.
 No need to register or provide any personal information.
+
 [Distribution](https://www.reaper.fm/dist-agreement.php)
 
 
