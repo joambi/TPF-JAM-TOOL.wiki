@@ -8,8 +8,6 @@
 * [Install the TPF-JAM-TOOL-TOOL](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Installation#installation-the-TPF-JAM-TOOL)
 * [Quick Start](https://github.com/jschuett/TPF-JAM-TOOL?tab=readme-ov-file#quick-start)
 * Basic functions
-* Advanced functions
 * [Troubleshooting](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Troubleshooting)
 * [Q&A](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Q&A)
-* Conclusion
 * [Links & Referencing](https://github.com/jschuett/TPF-JAM-TOOL?tab=readme-ov-file#links-and-referencing)
