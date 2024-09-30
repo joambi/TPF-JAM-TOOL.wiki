@@ -9,7 +9,7 @@
 * [Quick Start](https://github.com/jschuett/TPF-JAM-TOOL?tab=readme-ov-file#quick-start)
 * [How works the TPF-Client](https://github.com/zhdk/tpf-client)
 * [Basic functions](https://github.com/jschuett/tpf-jam-tool/wiki/Basic-functions)
-* [3D-Panning]()
+* [3D-Panning](https://github.com/jschuett/tpf-jam-tool/wiki/3D%E2%80%90Panning)
 * [Troubleshooting](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Troubleshooting)
 * [Q&A](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Q&A)
 * [Links & Referencing](https://github.com/jschuett/TPF-JAM-TOOL?tab=readme-ov-file#links-and-referencing)
