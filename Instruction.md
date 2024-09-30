@@ -22,6 +22,10 @@ And now .... let's jam...
 ![Bildschirmfoto 2024-06-12 um 14 34 10](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/signalflow.png)
 Fig 2: TPF-JAM-TOOL-Signalflow
 
+In the signal flow diagrams, you can see how the TPF-JAM-TOOL works and what possibilities it offers you.
+
+#### For example:
+
 - Low-latency bidirectional telematic jamming over Lan
 - Two Inputs (Mic/Inst) sending to max 16-Destinations/Locations
 - Receiving max. 16 locations 
