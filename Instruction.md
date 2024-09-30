@@ -19,7 +19,7 @@ And now .... let's jam...
 -----
 
 # What can TPF-JAM-TOOL do?
-![Bildschirmfoto 2024-06-12 um 14 34 10](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/signalflow.png)
+![Bildschirmfoto 2024-06-12 um 14 34 10](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/TPF-JAM-TOOL-Signalflow.png)
 Fig 2: TPF-JAM-TOOL-Signalflow
 
 In the signal flow diagrams, you can see how the TPF-JAM-TOOL works and what possibilities it offers you.
