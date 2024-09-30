@@ -8,5 +8,4 @@ Johannes Schuett / Roman Haefeli / Matthias Ziegler / Patrick Mueller
 ---
 
 
-![bb3272a7-cff0-4a40-b7f7-28fcc678058e](https://github.com/jschuett/tpf-jam-tool/assets/773797/1c2753eb-5be5-4d89-b769-39648dd61b77)
-Fig 01:The TPF-JAM-REAPER-TOOL in action.
+![TPF-JAM-TOOL - Overview](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/TPF-JAM-TOOL.jpg) Fig 1: TPF-JAM-TOOL in action.
