@@ -19,7 +19,8 @@ And now .... let's jam...
 -----
 
 # What can TPF-JAM-TOOL do?
-![Bildschirmfoto 2024-06-12 um 14 34 10](https://github.com/jschuett/TPF-JAM-TOOL/assets/773797/b4e76b2e-6555-4b45-8aae-14725feeb9d3)
+![Bildschirmfoto 2024-06-12 um 14 34 10](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/signalflow.png)
+Fig 2: TPF-JAM-TOOL-Signalflow
 
 - Low-latency bidirectional telematic jamming over Lan
 - Two Inputs (Mic/Inst) sending to max 16-Destinations/Locations
