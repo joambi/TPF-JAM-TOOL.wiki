@@ -3,7 +3,7 @@
 ## Pre-Installation:
 Make sure to have all these Applications pre-installed:
 * [TPF-JAM-TOOL](https://github.com/jschuett/tpf-jam-tool)
-* [TPF-Client_v2.0.18+](https://github.com/zhdk/tpf-client)
+* [TPF-Client_v2.0.19+](https://github.com/zhdk/tpf-client)
 * [ICST Ambisonics Plugins](https://github.com/schweizerweb/icst-ambisonics-plugins/wiki)
 
 NOTE: The LV2 version of the ICST AmbiPlugins is experimental and not jet-ready!!
@@ -69,7 +69,7 @@ Thats all!
 * Drag the Reaper.app into the folder ‘REAPER-JAM-TOOL’ [ /Applications/TPF-JAM-TOOL]
 
 Apple problem: The first time you have to open the applications with right-click or control-click (trackpad with two-finger click)
-The TPF client requires the Apple right in the system settings for the first time
+The TPF client requires the Apple right in the system settings for the first time.
 
 ### Note:
 REAPER: [Reaper](https://www.reaper.fm/)
