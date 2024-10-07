@@ -39,6 +39,10 @@ You don't need to register or personal details.
 5. Create in the 'Audio-Midi-Setting.[Audio-Midi-Setting](support.apple.com › guide › audio-midi-setup)app' an '[Aggregate](https://support.apple.com/en-us/102171)' with the name '**TPF-JAM-TOOL**'
 6. Ensure the 'TPF-JAM-TOOL' is activated as your 'Aggregate'!
 7. Open Reaper -> /Applications/TPF-JAM-TOOL/REAPER.app
+8. The first time you open 'TPF-JAM-TOOL' it ask your for the apple security reason. (fig.01)
+![Fig.01](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/Bildschirmfoto%202024-10-07%20um%2015.41.51.png)
+9. go to your 'Data protection & security' and answer with [yes]
+![Fig.02](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/Bildschirmfoto%202024-10-07%20um%2015.41.51.png)
 
 Thats all!
 
