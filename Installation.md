@@ -44,6 +44,9 @@ You don't need to register or personal details.
 9. go to your 'Data protection & security' and answer with [yes]
 ![Fig.02](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/Bildschirmfoto%202024-10-07%20um%2015.41.51.png)
 
+**Hint:**
+First time go to /Applications/TPF-JAM-TOOL/UserPlugins and open the 'reaper_reapack-arm64.dylib' and the 'reaper_sws-arm64.dylib' with the Terminal.app 
+
 Thats all!
 
 ---
