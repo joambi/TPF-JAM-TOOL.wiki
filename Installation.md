@@ -32,7 +32,7 @@ You don't need to register or personal details.
 - You have already created an audio aggregate called ‘TPF-JAM-TOOL’.
 
 1. Then download the latest [TPF-Client.app](https://github.com/zhdk/tpf-client/releases/tag/v2.0-beta19) open the .dmg and move the 'TPF-Client.app' to your Applications folder.  
-2. Download the ‘[latest_TPF-JAM-TOOL.dmg](https://github.com/jschuett/tpf-jam-tool/releases)’, open the DMG and move only the Folder 'TPF-JAM-TOOL in your /Applications folder.
+2. Download the ‘[latest_TPF-JAM-TOOL.dmg](https://github.com/jschuett/tpf-jam-tool/releases)’, move to /Desktop and open the DMG. When it is open move it only the Folder 'TPF-JAM-TOOL in your /Applications folder.
 3. Now download the [Reaper.app ](http://reaper.fm/download.php) version and copy the Reaper.app into the folder: /Applications/TPF-JAM-TOOL
 4. open with right-click the installer and install the 'Installer for TPF-JAM-TOOL (v2.0+)'
 4. The installer needs to restart your computer!
@@ -78,16 +78,6 @@ Thats all!
   * BlackHole64ch
 * [ICST Ambisonics Plugins](https://github.com/schweizerweb/icst-ambisonics-plugins/releases/tag/3.0.0.3)
 * [IEM Plugin-Suite](https://plugins.iem.at/download/)
-
-### INSTALLATION:
-* Unzip ‘Installer_TPF-JAM-TOOL_v2.0beta.pkg.zip’
-* Right-click on the installer and install ‘Installer for TPF-JAM-TOOL_v2.0beta’
-  Reboot your computer!
-* Download [Reaper](https://www.reaper.fm/download.php)
-* Drag the Reaper.app into the folder ‘REAPER-JAM-TOOL’ [ /Applications/TPF-JAM-TOOL]
-
-Apple problem: The first time you have to open the applications with right-click or control-click (trackpad with two-finger click)
-The TPF client requires the Apple right in the system settings for the first time.
 
 ### Note:
 REAPER: [Reaper](https://www.reaper.fm/)
