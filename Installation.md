@@ -45,7 +45,9 @@ You don't need to register or personal details.
 ![Fig.02](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/Bildschirmfoto%202024-10-07%20um%2015.41.51.png)
 
 **Hint:**
-First time go to /Applications/TPF-JAM-TOOL/UserPlugins and open the 'reaper_reapack-arm64.dylib' and the 'reaper_sws-arm64.dylib' with the Terminal.app 
+First time go to /Applications/TPF-JAM-TOOL/UserPlugins and open the 'reaper_reapack-arm64.dylib' and the 'reaper_sws-arm64.dylib' with the Terminal.app (Fig.03)
+
+![Fig.03](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/Bildschirmfoto%202024-10-07%20um%2017.25.21.png)
 
 Thats all!
 
