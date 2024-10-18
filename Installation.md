@@ -41,7 +41,7 @@ You don't need to register or personal details.
 * /Applications/TPF-JAM-TOOL/UserPlugins/reaper_imgui-arm64.dylib 
 * /Applications/TPF-JAM-TOOL/UserPlugins/reaper_sws-arm64.dylib
 7. Open Reaper -> /Applications/TPF-JAM-TOOL/REAPER.app
-8. Go to Reaper Settings, and choose 'TPF-JAM-TOOL' as Audio Devices.
+8. Go to Reaper Settings, and choose 'TPF-JAM-TOOL' as Audio Device.
 
 
 
