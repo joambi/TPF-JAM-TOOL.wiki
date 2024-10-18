@@ -25,14 +25,14 @@ You don't need to register or personal details.
 
 ----
 
-# Installation the 'TPF-JAM-TOOL':
+# Install 'TPF-JAM-TOOL':
 
 **Important:**
 - You have already installed all third-party tools and plugins.
 - You have already created an audio aggregate called ‘TPF-JAM-TOOL’.
 
 1. Then download the latest [TPF-Client.app](https://github.com/zhdk/tpf-client/releases/tag/v2.0-beta19) open the .dmg and move the 'TPF-Client.app' to your Applications folder.  
-2. Download the ‘[latest_TPF-JAM-TOOL.dmg](https://github.com/jschuett/tpf-jam-tool/releases)’, move to /Desktop and open the DMG. When it is open move only the Folder 'TPF-JAM-TOOL' in your /Applications folder.
+2. Download the ‘[latest_TPF-JAM-TOOL.dmg](https://github.com/jschuett/tpf-jam-tool/releases)’, move to the desktop, and open the DMG. When it is open, move only the Folder 'TPF-JAM-TOOL' to your Applications folder.
 3. Now download the [Reaper.app ](http://reaper.fm/download.php) version and copy the Reaper.app into the folder: /Applications/TPF-JAM-TOOL
 4. open with right-click the installer and install the 'Installer for TPF-JAM-TOOL (v2.0+)'
 4. The installer needs to restart your computer!
