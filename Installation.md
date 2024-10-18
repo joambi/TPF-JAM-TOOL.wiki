@@ -40,7 +40,8 @@ You don't need to register or personal details.
 6. Before opening Reaper, Mac Security authentication has to be solved. Open these two files once with right-click:
 * /Applications/TPF-JAM-TOOL/UserPlugins/reaper_imgui-arm64.dylib 
 * /Applications/TPF-JAM-TOOL/UserPlugins/reaper_sws-arm64.dylib
-6. Open Reaper -> /Applications/TPF-JAM-TOOL/REAPER.app
+7. Open Reaper -> /Applications/TPF-JAM-TOOL/REAPER.app
+8. Go to Reaper Settings, and choose 'TPF-JAM-TOOL' as Audio Devices.
 
 
 
@@ -60,6 +61,7 @@ Thats all!
 4. [TPF-Client.app](https://github.com/zhdk/tpf-client/blob/main/README.md) --> /Applications
 5. FacePoseHeadTraker.app --> /Applications
 6. Install [Google Chrome.app](https://support.google.com/chrome/answer/95346?hl=de&co=GENIE.Platform%3DDesktop)
+
 
 ### Please preinstall:
 * [BlackHole](https://existential.audio/blackhole/)
