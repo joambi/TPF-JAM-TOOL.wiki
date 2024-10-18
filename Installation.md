@@ -41,35 +41,12 @@ You don't need to register or personal details.
 * /Applications/TPF-JAM-TOOL/UserPlugins/reaper_imgui-arm64.dylib 
 * /Applications/TPF-JAM-TOOL/UserPlugins/reaper_sws-arm64.dylib
 7. Open Reaper -> /Applications/TPF-JAM-TOOL/REAPER.app
-8. Go to Reaper Settings, and choose 'TPF-JAM-TOOL' as Audio Device.
-
-
+8. Go to Reaper Settings, and choose 'TPF-JAM-TOOL' as the Audio Device.
 
 Thats all!
 
 ---
 
-### Manual installation:
-
-1. Install all plugins and third-party tools as described in ‘Before installation’.
-`Note: that a restart is required to install the ‘BlackHole Audiobridge’.`
-`Attention: The installations require additional Mac security authentication.`
-`TPF-JAM-TOOL has not been tested on [macOS Sequoia](https://www.apple.com/chde/macos/macos-sequoia/).`
-
-2. unzip the 'TPF-JAM-TOOL.zip' and move the Folder to your /Applications Folder.
-3. TPF-JAM-TOOL --> /Applications
-4. [TPF-Client.app](https://github.com/zhdk/tpf-client/blob/main/README.md) --> /Applications
-5. FacePoseHeadTraker.app --> /Applications
-6. Install [Google Chrome.app](https://support.google.com/chrome/answer/95346?hl=de&co=GENIE.Platform%3DDesktop)
-
-
-### Please preinstall:
-* [BlackHole](https://existential.audio/blackhole/)
-  * BlackHole2ch
-  * BlackHole16ch
-  * BlackHole64ch
-* [ICST Ambisonics Plugins](https://github.com/schweizerweb/icst-ambisonics-plugins/releases/tag/3.0.0.3)
-* [IEM Plugin-Suite](https://plugins.iem.at/download/)
 
 ### Note:
 REAPER: [Reaper](https://www.reaper.fm/)
