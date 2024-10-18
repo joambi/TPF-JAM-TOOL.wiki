@@ -4,7 +4,7 @@
 Make sure to have all these Applications pre-installed:
 * [TPF-JAM-TOOL](https://github.com/jschuett/tpf-jam-tool)
 * [TPF-Client_v2.0+](https://github.com/zhdk/tpf-client) (latest)
-* [ICST Ambisonics Plugins](https://github.com/schweizerweb/icst-ambisonics-plugins/wiki)
+* [ICST Ambisonics Plugins](https://github.com/schweizerweb/icst-ambisonics-plugins/releases)
 
 NOTE: The LV2 version of the ICST AmbiPlugins is experimental and not jet-ready!!
 
