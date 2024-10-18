@@ -34,7 +34,7 @@ You don't need to register or personal details.
 1. Then download the latest [TPF-Client.app](https://github.com/zhdk/tpf-client/releases/tag/v2.0-beta19), open the .dmg and move the 'TPF-Client.app' to your Applications folder.  
 2. Download the latest [TPF-JAM-TOOL.dmg](https://github.com/jschuett/tpf-jam-tool/releases), move to the desktop, and open the DMG. When it opens, move only the Folder 'TPF-JAM-TOOL' to your Applications folder.
 3. Now download the newest [Reaper.app](http://reaper.fm/download.php) version and copy it into the folder: /Applications/TPF-JAM-TOOL
-4. In the 'Audio-Midi-Setting.app' create a '[Aggregate](https://support.apple.com/en-us/102171)' with the name '**TPF-JAM-TOOL**' as shown in the figure below.
+4. In the 'Audio-MIDI-Setup.app' create an '[Aggregate](https://support.apple.com/en-us/102171)' with the name '**TPF-JAM-TOOL**', as shown in the figure below.
 
 
 
