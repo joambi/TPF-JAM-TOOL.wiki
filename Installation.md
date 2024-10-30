@@ -40,6 +40,7 @@ Ensure the 'TPF-JAM-TOOL' is activated as your 'Aggregate'!
 Before opening Reaper, Mac Security authentication has to be solved. Open these two files once with right-click:
 * /Applications/TPF-JAM-TOOL/UserPlugins/reaper_imgui-arm64.dylib 
 * /Applications/TPF-JAM-TOOL/UserPlugins/reaper_sws-arm64.dylib
+
   Tip: For the first time, open all .dylib in the Terminal.app (following Fig.)
 
   ![Fig.03](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/Apple.png)
