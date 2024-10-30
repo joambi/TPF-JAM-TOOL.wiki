@@ -37,16 +37,18 @@ You don't need to register or share personal details.
 4. In the 'Audio-MIDI-Setup' create an '[Aggregate](https://support.apple.com/en-us/102171)' with the name '**TPF-JAM-TOOL**', as shown in the figure below.
    ![TPF-AGGREGATE](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/tpf-jam-tool_aggregate.png)
 Ensure the 'TPF-JAM-TOOL' is activated as your 'Aggregate'!
-Before opening Reaper, Mac Security authentication has to be solved. Open these two files once with right-click:
-* /Applications/TPF-JAM-TOOL/UserPlugins/reaper_imgui-arm64.dylib 
-* /Applications/TPF-JAM-TOOL/UserPlugins/reaper_sws-arm64.dylib
 
-  Tip: For the first time, open all .dylib in the Terminal.app (following Fig.)
+Before opening Reaper, Mac Security authentication has to be solved. 
+Open these two files once with right-click:
+   * /Applications/TPF-JAM-TOOL/UserPlugins/reaper_imgui-arm64.dylib 
+   * /Applications/TPF-JAM-TOOL/UserPlugins/reaper_sws-arm64.dylib
+
+Tip: For the first time, open all .dylib in the Terminal.app (Fig.below)
 
   ![Fig.03](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/Apple.png)
 
-7. Open Reaper -> /Applications/TPF-JAM-TOOL/REAPER.app
-8. Go to Reaper Settings, and choose 'TPF-JAM-TOOL' as the Audio Device.
+5. Open Reaper -> /Applications/TPF-JAM-TOOL/REAPER.app
+6. Go to Reaper Settings, and choose 'TPF-JAM-TOOL' as the Audio Device.
 
 Thats all!
 
