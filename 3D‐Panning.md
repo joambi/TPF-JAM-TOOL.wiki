@@ -1,15 +1,15 @@
 3D-Panning for Headphone
 
 ![Fig.04 3D-panning for Headphone](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/3D-Panner.png)
-The TPF-JAM-TOOL communicate with the TPF-Client.app over OSC (OpenSoundControl).
+The TPF-JAM-TOOL communicates with the TPF-Client.app over OSC (OpenSoundControl).
 
-* The TPF-Client sending the 'Peer-names' to the Reaper Tracks and reflected also in the ICST_AmbiEnc plugin.
-  (part of the [tpf-jam-tool](https://github.com/jschuett/tpf-jam-tool) package). 
+* The TPF client sends the ‘peer names’ to the Reaper tracks and also reflects them in the radar/spider of the ICST_AmbiEnc plugin.
 
-* For it to work, the OSC receive port in the AmbiEnc must be enabled and port set to 50001.
+* For this to work, the OSC receive port must be activated in the Ambisonics Encoder and the port set to 50001. 
+  Open 'Preferences --> OSC In'
+
+* If you change a ‘Jam Tool Template’ in Reaper, you have to close and reopen the ‘TPF client.app’ using the ‘ON/OFF’ buttons. 
+  Only then will the names of the track tracks and  the AmbiEncoder spider be added.
     
-* Work-around visual artefacts in settings panel after loading settings with load from.
-  Settings from load from are immediately applied (no need to load settings twice)
-  Menu About shows tpf-client's README, not Pd's.
 
 * For more informations about the ICST AmbiEncoder go to [ambisonics.ch](https://ambisonics.ch/page/icst-ambisonics-plugins)
