@@ -45,7 +45,7 @@ Open these two files once with right-click:
 
 Tip: For the first time, open all .dylib in the Terminal.app (Fig.below)
 
-  ![Fig.03](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/Apple.png)
+     ![Fig.03](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/Apple.png)
 
 5. Open Reaper -> /Applications/TPF-JAM-TOOL/REAPER.app
 6. Go to Reaper Settings, and choose 'TPF-JAM-TOOL' as the Audio Device.
