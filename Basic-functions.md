@@ -1,1 +1,1 @@
-![Fig.3 Basic-functions](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/Basics-functions.png)Basic function
+![Fig.3 Basic-functions](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/Basics-functions.png)Basic functions
