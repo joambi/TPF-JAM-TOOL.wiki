@@ -50,7 +50,8 @@ Tip: For the first time, open all .dylib in the Terminal.app (Fig.below)
 5. Open Reaper -> /Applications/TPF-JAM-TOOL/REAPER.app
 6. Go to Reaper Settings, and choose 'TPF-JAM-TOOL' as the Audio Device.
 
-Thats all!
+
+**Thats all!**
 
 ---
 
