@@ -6,21 +6,21 @@ Make sure to have all these Applications pre-installed:
 * [TPF-Client_v2.0+](https://github.com/zhdk/tpf-client) (latest)
 * [ICST Ambisonics Plugins](https://github.com/schweizerweb/icst-ambisonics-plugins/releases)
 
-NOTE: The LV2 version of the ICST AmbiPlugins is experimental and not jet-ready!!
+NOTE: The LV2 version of the ICST AmbiPlugins is experimental and not yet-ready!!
 
 ### 3rd-party tools:
 * [IEM-Plugin-Suite](https://plugins.iem.at/)
 * [Reaper.fm](https://www.reaper.fm/) (DAW)-> Donate
-* [SWS/S&M](https://www.sws-extension.org/) (A Reaper Plugin Extention) -> Donate
-* [ReaPack](https://reapack.com/) (ReaPack is a package manager)-> Donate
+* [SWS/S&M](https://www.sws-extension.org/)(Reaper Plugin Extention) -> Donate
+* [ReaPack](https://reapack.com/)(ReaPack is a package manager)-> Donate
 * [BlackHole](https://existential.audio/blackhole/) is a modern macOS virtual audio loopback driver that allows applications to pass audio to other applications with zero additional latency. -> Donate
 * [FacePoseHeadTracker.app](https://www.patreon.com/posts/free-webcam-head-66124976)
 
 **Note:**
 REAPER: [Reaper](https://www.reaper.fm/) 
-Download REAPER below for a free, fully functional 60-day evaluation. 
+Download for a free, fully functional 60-day evaluation. 
 
-You don't need to register or personal details.
+You don't need to register or share personal details.
 [Distribution](https://www.reaper.fm/dist-agreement.php)
 
 ----
