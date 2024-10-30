@@ -57,7 +57,7 @@ Thats all!
 
 ### Note:
 REAPER: [Reaper](https://www.reaper.fm/)
-Download REAPER below for a free, fully functional 60-day trial.
+Download REAPER for a free, fully functional 60-day trial.
 You don't need to register or provide any personal information.
 
 [Distribution](https://www.reaper.fm/dist-agreement.php)
