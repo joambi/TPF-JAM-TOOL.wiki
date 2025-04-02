@@ -2,11 +2,10 @@
 
 [Instruction](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Instruction)
 
-[Installation](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Installation)
+[Installation](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Installation) (macOS only)
 
 * [Pre-Installation](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Installation#pre-installation)
 * [Install the TPF-JAM-TOOL](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Installation#installation-the-TPF-JAM-TOOL) (macOS)
-* * [Install the TPF-JAM-TOOL](https://github.com/jschuett/tpf-jam-tool/wiki/Install-the-TPF%E2%80%90JAM%E2%80%90TOOL-Linux) (linux)
 * [Quick Start](https://github.com/jschuett/TPF-JAM-TOOL?tab=readme-ov-file#quick-start)
 * [How the TPF-Client works](https://github.com/zhdk/tpf-client)
 * [Basic functions](https://github.com/jschuett/tpf-jam-tool/wiki/Basic-functions)
