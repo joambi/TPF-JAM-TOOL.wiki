@@ -2,11 +2,11 @@
 
 ## Pre-Installation:
 Make sure to have all these Applications pre-installed:
-* [TPF-JAM-TOOL](https://github.com/jschuett/tpf-jam-tool)
+* [TPF-JAM-TOOL](https://github.com/joambi/tpf-jam-tool)
 * [TPF-Client_v2.0+](https://github.com/zhdk/tpf-client) (latest)
 * [ICST Ambisonics Plugins](https://github.com/schweizerweb/icst-ambisonics-plugins/releases) (latest)
 
-NOTE: The LV2 version of the ICST AmbiPlugins is experimental and not yet-ready!!
+NOTE: The LV2 version of the ICST AmbiPlugins is experimental and not yet ready!!
 
 ### 3rd-party tools:
 * [IEM-Plugin-Suite](https://plugins.iem.at/)
@@ -18,7 +18,7 @@ NOTE: The LV2 version of the ICST AmbiPlugins is experimental and not yet-ready!
 
 **Note:**
 REAPER: [Reaper](https://www.reaper.fm/) 
-Download for a free, fully functional 60-day evaluation. 
+Download a free, fully functional 60-day evaluation. 
 
 You don't need to register or share personal details.
 [Distribution](https://www.reaper.fm/dist-agreement.php)
@@ -29,36 +29,36 @@ You don't need to register or share personal details.
 
 **Important:**
 - You have already installed all third-party tools and plugins.
-- You have already created an audio aggregate called ‘TPF-JAM-TOOL’.
+- You have already created an audio aggregate called ‘TPF-JAM-TOOL. ’
 
-1. Download the latest [TPF-Client.app](https://github.com/zhdk/tpf-client/releases/tag/v2.0-beta19), open the .dmg and move the 'TPF-Client.app' to your Applications folder.  
-2. Download the latest [TPF-JAM-TOOL.dmg](https://github.com/jschuett/tpf-jam-tool/releases), move it to the desktop, and open the DMG. When it opens, move only the Folder 'TPF-JAM-TOOL' to your Applications folder.
+1. Download the latest [TPF-Client.app](https://github.com/zhdk/tpf-client/releases/tag/v2.0-beta19), open the .dmg, and move the 'TPF-Client.app' to your Applications folder.  
+2. Download the latest [TPF-JAM-TOOL.dmg](https://github.com/joambi/tpf-jam-tool/releases), move it to the desktop, and open the DMG. When it opens, move only the Folder 'TPF-JAM-TOOL' to your Applications folder.
 3. Now download the newest [Reaper.app](http://reaper.fm/download.php) version and copy it into the folder: /Applications/TPF-JAM-TOOL
 4. In the 'Audio-MIDI-Setup' create an '[Aggregate](https://support.apple.com/en-us/102171)' with the name '**TPF-JAM-TOOL**', as shown in the figure below.
-   ![TPF-AGGREGATE](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/tpf-jam-tool_aggregate.png)
+   ![TPF-AGGREGATE](https://github.com/joambi/tpf-jam-tool/blob/main/Pictures/tpf-jam-tool_aggregate.png)
 Ensure the 'TPF-JAM-TOOL' is activated as your 'Aggregate'!
 
 Before opening Reaper, Mac Security authentication has to be solved. 
-Open these two files once with right-click:
+Open these two files once by right-clicking:
    * /Applications/TPF-JAM-TOOL/UserPlugins/reaper_imgui-arm64.dylib 
    * /Applications/TPF-JAM-TOOL/UserPlugins/reaper_sws-arm64.dylib
 
 Tip: For the first time, open all .dylib in the Terminal.app (Fig.below)
 
-  ![Fig.03](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/Apple.png)
+  ![Fig.03](https://github.com/joambi/tpf-jam-tool/blob/main/Pictures/Apple.png)
 
 5. Open Reaper -> /Applications/TPF-JAM-TOOL/REAPER.app
-6. Go to Reaper Settings, and choose 'TPF-JAM-TOOL' as the Audio Device.
+6. Go to Reaper Settings and choose 'TPF-JAM-TOOL' as the Audio Device.
 
 
-**Thats all!**
+**That's all!**
 
 ---
 
 
 ### Note:
 [Reaper](https://www.reaper.fm/)
-Download for a free, fully functional 60-day trial.
+Download a free, fully functional 60-day trial.
 You don't need to register or provide any personal information.
 
 [Distribution](https://www.reaper.fm/dist-agreement.php)
