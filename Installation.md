@@ -34,6 +34,7 @@ You don't need to register or share personal details.
 1. Download the latest [TPF-Client.app](https://github.com/zhdk/tpf-client/releases/tag/v2.0-beta19), open the .dmg, and move the 'TPF-Client.app' to your Applications folder.  
 2. Download the latest [TPF-JAM-TOOL.zip](https://github.com/joambi/tpf-jam-tool/releases), unzip it, move it to the desktop. 
    When it opens, move only the Folder 'TPF-JAM-TOOL' to your Applications folder.
+![unzip](https://github.com/joambi/TPF-JAM-TOOL/blob/main/Pictures/unzip_tpf-jam-tool.png)
 ![tpf-jam-tool](https://github.com/joambi/TPF-JAM-TOOL/blob/main/Pictures/install%20tpf-jam-tool.png)
 3. Now download the newest [Reaper.app](http://reaper.fm/download.php) version and copy it into the folder: /Applications/TPF-JAM-TOOL
  ![TPF-AGGREGATE](https://github.com/joambi/tpf-jam-tool/blob/main/Pictures/tpf-jam-tool_aggregate.png)
