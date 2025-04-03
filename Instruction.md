@@ -19,7 +19,7 @@ And now .... let's jam...
 -----
 
 # What can TPF-JAM-TOOL do?
-![Bildschirmfoto 2024-06-12 um 14 34 10](https://github.com/jschuett/tpf-jam-tool/blob/main/Pictures/TPF-JAM-TOOL-Signalflow.png)
+![Bildschirmfoto 2024-06-12 um 14 34 10](https://github.com/joambi/tpf-jam-tool/blob/main/Pictures/TPF-JAM-TOOL-Signalflow.png)
 Fig 2: TPF-JAM-TOOL-Signalflow
 
 In the signal flow diagrams, you can see how the TPF-JAM-TOOL works and what possibilities it offers you.
@@ -34,7 +34,7 @@ In the signal flow diagrams, you can see how the TPF-JAM-TOOL works and what pos
 - Head tracking (Headphones)
 - Recording
 - Playback of audio from the DAW
-- Rec/Play from external sources (e.g. Ableton)
+- Rec/Play from external sources (e.g., Ableton)
 - Play Video from the DAW
 - The tools are freely available
 
@@ -42,10 +42,10 @@ In the signal flow diagrams, you can see how the TPF-JAM-TOOL works and what pos
 ---
 
 
-### You can download the TPF-JAM-TOOL here: https://github.com/jschuett/tpf-jam-tool/releases
+### You can download the TPF-JAM-TOOL here: https://github.com/joambi/tpf-jam-tool/releases
 #### NOTE:
 TPF-JAM-TOOL is for testing and is still under development!
-Please read the [installation](https://github.com/jschuett/TPF-JAM-TOOL/wiki/Installation) instructions!
+Please read the [installation](https://github.com/joambi/TPF-JAM-TOOL/wiki/Installation) instructions!
 
 ---
 
@@ -70,28 +70,28 @@ After downloading, open the dmg file and drag the Reaper.app into the folder '/A
 You have completed all pre-installations and are up to date.
 
 --> Restart Computer!
-1. first setup your Audio Interface and Hardware components, e.g.
+1. First, set up your Audio Interface and Hardware components, e.g.
 	- Mic (CH1)
 	- Instrument (Keyboard) (CH2)
-2. be sure that your hardware works correctly with your Mac/PC
-3. create an aggregate (Mac) and name it as shown in the following picture. The correct order of components is crucial.
+2. Be sure that your hardware works correctly with your Mac/PC
+3. Create an aggregate (Mac) and name it as shown in the following picture. The correct order of components is crucial.
     <img width="1463" alt="Apple_Aggregate_TPF-JAM-TOOL" src="https://github.com/jschuett/TPF-JAM-TOOL/assets/773797/92645938-7ed3-4cb8-abf4-73c7acf25b81">
 
 
-4. by Mail invitation from 'Bandleader', you get all the needed information, like server address, room, and link to Livelab
-5. open Reaper, then choose "Setting" -> "Device" and select your 'Aggregate TPF-JAM-TOOL'.
-6. the left toolbar of the Reaper template contains all the necessary functions for a telematic connection.
-7. press the button 'tpf-client on'
+4. By mail invitation from 'Bandleader', you get all the needed information, like server address, room, and link to Livelab
+5. Open Reaper, then choose "Setting" -> "Device" and select your 'Aggregate TPF-JAM-TOOL'.
+6. The left toolbar of the Reaper template contains all the necessary functions for a telematic connection.
+7. Press the button 'tpf-client on'
 8. go to Settings in 'tpf-client', and add your <location-name> and the <jamming-room-name>.
       
 <img width="620" alt="Bildschirmfoto 2024-06-13 um 15 43 45" src="https://github.com/jschuett/TPF-JAM-TOOL/assets/773797/8d78c821-213e-4600-9d38-51bcb5ace7b5">
 
   
-9. before connecting to the server, check your inputs in Reaper and unmute your local inputs 1 and 2 (the channels in tpf-client are green flickering)
-10. to connect to the server, click the top left square in the tpf-client. If connected, it will turn blue. 
-11. one by one, all fellow musicians/locations will appear. You can connect by clicking the square on the left. You should now hear them all.
-12. click "LiveLab on' in the left toolbar of Reaper, and Safari will open. Type in the LiveLab URL you received from the bandleader. In the settings of LiveLab choose 'no audio'. 13. then click 'start'. You should now be connected by video. 
-    (set Google-Chrome.app as your main Browser)
+9. Before connecting to the server, check your inputs in Reaper and unmute your local inputs 1 and 2 (the channels in tpf-client are green flickering)
+10. To connect to the server, click the top left square in the tpf-client. If connected, it will turn blue. 
+11. One by one, all fellow musicians/locations will appear. You can connect by clicking the square on the left. You should now hear them all.
+12. Click "LiveLab on' in the left toolbar of Reaper, and Safari will open—type in the LiveLab URL you received from the bandleader. In the settings of LiveLab, choose 'no audio. 13. then click 'start'. You should now be connected by video. 
+    (Set Google-Chrome.app as your main Browser)
 
 Your audio should be connected to the TPF client and all other musicians/locations. You are connected to video via LiveLab in the Chrome browser. 
 So, happy jamming...
@@ -100,9 +100,9 @@ So, happy jamming...
 
 ### Closing the session
 
-1. click 'tpf-client off'. A message will remind you to disconnect all connections before.
-2. press FPHD and LiveLab off
-3. close your Reaper session
+1. Click 'tpf-client off'. I just wanted to remind you to disconnect all connections before.
+2. Press FPHD and LiveLab off
+3. Close your Reaper session
 
 
 For more detailed information, visit Wiki (https://github.com/jschuett/tpf-jam-tool/wiki) -->, which is still in progress!
@@ -133,8 +133,8 @@ For any bug, issue, or suggestion, please open an issue
 ---
 
 #### NOTE to REAPER: 
-Reaper is not free, but you get 60 days of evaluation free, with full functionality and no strings attached. All license purchases are final.
-If you own multiple computers, you may install the same license key on all of them as long as you only use REAPER on one computer at a time.
+Reaper is not free, but you get 60 days of evaluation with full functionality and no strings attached. All license purchases are final.
+If you own multiple computers, you may install the same license key on them if you only use REAPER on one computer at a time.
 [Purchasing Reaper](https://www.reaper.fm/purchase.php)
 We have to thank all these wonderful resources:
 - [SWS/S&M EXTENSION](https://www.sws-extension.org/)
